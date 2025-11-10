@@ -21,7 +21,7 @@ export const sendOtp = async (req, res) => {
       const now = new Date();
       const lastRequest = user.last_otp_request ? new Date(user.last_otp_request) : null;
 
-      if (lastRequest && (now - lastRequest) / 1000 < 60) {
+      if (lastRequest && (now - lastRequest) / 1000 < 20) {
         return res.status(429).json({ message: "Please wait before requesting a new OTP" });
       }
     } else {
