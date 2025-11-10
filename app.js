@@ -31,7 +31,7 @@ app.get("/api/hello", (req, res) => {
   const uptimeHuman = new Date(uptimeSeconds * 1000).toISOString().substr(11, 8); // HH:MM:SS
 
   res.json({
-    message: "Hello! दीपावली की हार्दिक शुभकामनाएं 🪔",
+    message: "Hello! दीपावली की हार्दिक शुभकामनाएं 🪔 Vibhu",
     uptime_seconds: Number(uptimeSeconds.toFixed(2)),
     uptime: uptimeHuman,
     started_at: startedAt,
